@@ -1,0 +1,284 @@
+{
+ "n": [
+  7
+ ],
+ "K": 4,
+ "graphs": 1044,
+ "variants": [
+  {
+   "method": "balanced",
+   "seed": 0,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6091954022988506,
+   "effective_K": 4,
+   "net_gain": 0.3591954022988506,
+   "majority": 0.25,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 0,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6159003831417624,
+   "effective_K": 4,
+   "net_gain": 0.2547892720306513,
+   "majority": 0.3611111111111111,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 1,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6159003831417624,
+   "effective_K": 4,
+   "net_gain": 0.2547892720306513,
+   "majority": 0.3611111111111111,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 2,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6206896551724138,
+   "effective_K": 4,
+   "net_gain": 0.25862068965517243,
+   "majority": 0.3620689655172414,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 3,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6197318007662835,
+   "effective_K": 4,
+   "net_gain": 0.2547892720306513,
+   "majority": 0.3649425287356322,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 4,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6168582375478927,
+   "effective_K": 4,
+   "net_gain": 0.2557471264367816,
+   "majority": 0.3611111111111111,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 5,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6197318007662835,
+   "effective_K": 4,
+   "net_gain": 0.2567049808429119,
+   "majority": 0.36302681992337166,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 6,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6197318007662835,
+   "effective_K": 4,
+   "net_gain": 0.2547892720306513,
+   "majority": 0.3649425287356322,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 7,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6206896551724138,
+   "effective_K": 4,
+   "net_gain": 0.25862068965517243,
+   "majority": 0.3620689655172414,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 8,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6197318007662835,
+   "effective_K": 4,
+   "net_gain": 0.2567049808429119,
+   "majority": 0.36302681992337166,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 9,
+   "invariant": "LAM2",
+   "valid": true,
+   "p1": 0.6197318007662835,
+   "effective_K": 4,
+   "net_gain": 0.2567049808429119,
+   "majority": 0.36302681992337166,
+   "status": "ok"
+  },
+  {
+   "method": "balanced",
+   "seed": 0,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.5919540229885057,
+   "effective_K": 4,
+   "net_gain": 0.34195402298850575,
+   "majority": 0.25,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 0,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.6302681992337165,
+   "effective_K": 4,
+   "net_gain": 0.22413793103448276,
+   "majority": 0.4061302681992337,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 1,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.6331417624521073,
+   "effective_K": 4,
+   "net_gain": 0.2270114942528736,
+   "majority": 0.4061302681992337,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 2,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.6302681992337165,
+   "effective_K": 4,
+   "net_gain": 0.2222222222222222,
+   "majority": 0.40804597701149425,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 3,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.6331417624521073,
+   "effective_K": 4,
+   "net_gain": 0.2270114942528736,
+   "majority": 0.4061302681992337,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 4,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.6302681992337165,
+   "effective_K": 4,
+   "net_gain": 0.2222222222222222,
+   "majority": 0.40804597701149425,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 5,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.6331417624521073,
+   "effective_K": 4,
+   "net_gain": 0.2270114942528736,
+   "majority": 0.4061302681992337,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 6,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.6302681992337165,
+   "effective_K": 4,
+   "net_gain": 0.22413793103448276,
+   "majority": 0.4061302681992337,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 7,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.6331417624521073,
+   "effective_K": 4,
+   "net_gain": 0.2270114942528736,
+   "majority": 0.4061302681992337,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 8,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.6302681992337165,
+   "effective_K": 4,
+   "net_gain": 0.22413793103448276,
+   "majority": 0.4061302681992337,
+   "status": "ok"
+  },
+  {
+   "method": "kmeans",
+   "seed": 9,
+   "invariant": "TRANS",
+   "valid": true,
+   "p1": 0.6331417624521073,
+   "effective_K": 4,
+   "net_gain": 0.2270114942528736,
+   "majority": 0.4061302681992337,
+   "status": "ok"
+  }
+ ],
+ "H_S1": {
+  "seed_spread": {
+   "LAM2": 0.0048,
+   "TRANS": 0.0029
+  },
+  "verdict": "SUPPORTED"
+ },
+ "H_S2": {
+  "gaps": {
+   "LAM2": {
+    "method_gap": 0.0097,
+    "seed_spread": 0.0048
+   },
+   "TRANS": {
+    "method_gap": 0.0398,
+    "seed_spread": 0.0029
+   }
+  },
+  "verdict": "SUPPORTED"
+ },
+ "H_S3": {
+  "means": {
+   "LAM2": 0.618,
+   "TRANS": 0.6281
+  },
+  "verdict": "REFUTED"
+ },
+ "negative_control": {
+  "p1": 0.2662835249042146,
+  "majority": 0.25,
+  "net_gain": 0.016283524904214586,
+  "verdict": "PASS"
+ }
+}

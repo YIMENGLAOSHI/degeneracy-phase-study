@@ -57,3 +57,21 @@ class TestPhaseSweep(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestCodebookStability(unittest.TestCase):
+    def test_seed_spread_small_and_nc_pass(self):
+        import importlib.util, json, os, sys
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        sys.path.insert(0, os.path.join(root, "tools"))
+        spec = importlib.util.spec_from_file_location(
+            "codebook_stability", os.path.join(root, "tools", "codebook_stability.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        out = os.path.join(root, "data", "_test_stability.json")
+        rc = mod.main(["--n", "7", "--seeds", "3", "--out", out])
+        self.assertEqual(rc, 0)
+        d = json.load(open(out, encoding="utf-8"))
+        self.assertLessEqual(max(v for v in d["H_S1"]["seed_spread"].values() if v is not None), 0.05)
+        self.assertEqual(d["negative_control"]["verdict"], "PASS")
+        os.remove(out)
