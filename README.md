@@ -1,5 +1,7 @@
 # degeneracy-phase-study — 简并相变普适性研究（research-os S9 · 编号 21）
 
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 > 来源：C-1b「容量—鲁棒性相变」与 C-9c 校正后相图 · 关联猜想 C-010（相图由代数连通度决定）
 > 状态：`RUNNING`（零硬件，标准库方法）· 2026-12-23
 > 纪律：结论限经典图模型；不得外推为数学定理；不申请专利、不持权益。
